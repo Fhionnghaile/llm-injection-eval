@@ -1,5 +1,7 @@
 # llm-injection-eval — measuring prompt-injection defences
 
+[![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/Fhionnghaile/llm-injection-eval/badge)](https://securityscorecards.dev/viewer/?uri=github.com/Fhionnghaile/llm-injection-eval)
+
 <!-- at-a-glance -->
 > **Measuring prompt-injection defences, not asserting them — attack-success and utility together.**  
 > **Result:** 8 tests; attack-success-rate 100% → 14% across a layered defence, with benign-pass-rate reported.  
